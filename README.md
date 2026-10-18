@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working At @uniphi<br>👯 I’m looking to collaborate on GENAI RELATED PROJECTS AND FULLSTACK TOO<br>🤝 I’m looking for help with GenAi and LLM<br>🌱 I’m currently learning GENAI and AGENTIC WORKFLOW<br>💬 Ask me about Frontend related things
+🔭 I’m currently working At @uniphi<br>👯 I’m looking to collaborate on GENAI RELATED PROJECTS AND FULLSTACK TOO <br>🤝 I’m looking for help with GenAi and LLM<br>🌱 I’m currently learning GENAI and AGENTIC WORKFLOW<br>💬 Ask me about Frontend and Backend related things
 
 
 ## 🌐 Socials:
