@@ -21,6 +21,11 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Deepakkar001&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
+## 🌟 Open Source Contributions
+
+- **[Veylit](https://github.com/code-savan/veylit)**: Dynamic Island for the Mac (Swift)
+  Contributed the charging light on the lock screen and on a dark screen, released in [v2.6.0](https://github.com/code-savan/veylit/releases/tag/v2.6.0) · [PR #22](https://github.com/code-savan/veylit/pull/22)
+
 ---
 [![](https://visitcount.itsvg.in/api?id=Deepakkar001&icon=0&color=0)](https://visitcount.itsvg.in)
 
